@@ -1,1 +1,1 @@
-Copyright(c)  Pedro H. Penna
+Copyright(c) 2011-2016 Pedro H. Penna
